@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f8f8f8;
+  color: #222;
+}
+header {
+  background: #1e3d59;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+a {
+  color: #1e3d59;
+  text-decoration: none;
+}
+#surah-list {
+  max-width: 900px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+.surah-card {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,.1);
+}
+.surah-card:hover {
+  background: #eef5f9;
+}
+#ayahs {
+  max-width: 900px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+}
+.ayah {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 15px;
+}
+.arabic {
+  font-size: 22px;
+  text-align: right;
+  direction: rtl;
+}
+.transliteration {
+  color: #555;
+  margin-top: 8px;
+}
